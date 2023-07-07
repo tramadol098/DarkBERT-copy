@@ -4,6 +4,10 @@ datasets:
 - s2w-ai/CoDA
 - s2w-ai/DarkBERT-benchmark
 pipeline_tag: fill-mask
+widget:
+  - text: >-
+      The most trusted online bulk [MASK] seller in the world -Consistent 90%+ purity -All shipments straight off the brick. 250-500g orders received a portion of a stamped brick. At 1000g, full stamped bricks are shipped. -We utilize the best packaging equipment available for the highest level of stealth and security.
+
 extra_gated_prompt: "DarkBERT is available for access upon request. Users may
   submit their request using the form below, which includes the name of the
   user, the user’s institution, the user’s email address that matches the
