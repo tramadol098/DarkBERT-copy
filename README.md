@@ -60,5 +60,12 @@ DarkBERT is available for access upon request. Users may
   the bottom of the page) when using or citing the model in their research or
   article.
 
+## What is included?
+The preprocessed version of DarkBERT can be found in the repository.
+We also plan to upload the benchmark datasets very soon on the `benchmark-dataset` directory.
+
 ## Citation
-If you are using the DarkBERT model, please cite the following paper accordingly: (TBD)
+If you are using the DarkBERT model, please cite the following paper accordingly:
+```
+Youngjin Jin, Eugene Jang, Jian Cui, Jin-Woo Chung, Yongjae Lee, and Seungwon Shin. 2023. DarkBERT: A Language Model for the Dark Side of the Internet. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 7515–7533, Toronto, Canada. Association for Computational Linguistics.
+```
