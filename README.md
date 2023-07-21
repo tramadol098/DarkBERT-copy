@@ -79,13 +79,13 @@ Benchmark datasets in the `benchmark-dataset` directory.
 {'score': 0.028982503339648247, 'token': 2196, 'token_str': ' drugs', 'sequence': 'RagnarLocker, LockBit, and REvil are types of drugs.'},
 {'score': 0.020001502707600594, 'token': 11344, 'token_str': ' hackers', 'sequence': 'RagnarLocker, LockBit, and REvil are types of hackers.'}]
 
->>>from transformers import AutoModel, AutoTokenizer
->>>model = AutoModel.from_pretrained(folder_dir)
->>>tokenizer = AutoTokenizer.from_pretrained(folder_dir)
->>>text = "Recent research has suggested that there are clear differences in the language used in the Dark Web compared to that of the Surface Web."
->>>encoded = tokenizer(text, return_tensors="pt")
->>>output = model(**encoded)
->>>output[0].shape
+>>> from transformers import AutoModel, AutoTokenizer
+>>> model = AutoModel.from_pretrained(folder_dir)
+>>> tokenizer = AutoTokenizer.from_pretrained(folder_dir)
+>>> text = "Recent research has suggested that there are clear differences in the language used in the Dark Web compared to that of the Surface Web."
+>>> encoded = tokenizer(text, return_tensors="pt")
+>>> output = model(**encoded)
+>>> output[0].shape
 
 torch.Size([1, 27, 768])
 
