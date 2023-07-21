@@ -61,9 +61,35 @@ DarkBERT is available for access upon request. Users may
   article.
 
 ## What is included?
-The preprocessed version of DarkBERT can be found in the repository.
-We also plan to upload the benchmark datasets very soon on the `benchmark-dataset` directory.
 
+The preprocessed version of DarkBERT.
+
+Benchmark datasets in the `benchmark-dataset` directory.
+
+## Sample Usage
+```python
+>>> from transformers import pipeline
+>>> folder_dir = "DarkBERT"
+>>> unmasker = pipeline('fill-mask', model=folder_dir)
+>>> unmasker("RagnarLocker, LockBit, and REvil are types of <mask>.")
+
+[{'score': 0.4952353239059448, 'token': 25346, 'token_str': ' ransomware', 'sequence': 'RagnarLocker, LockBit, and REvil are types of ransomware.'},
+{'score': 0.04661545157432556, 'token': 16886, 'token_str': ' malware', 'sequence': 'RagnarLocker, LockBit, and REvil are types of malware.'},
+{'score': 0.04217657446861267, 'token': 28811, 'token_str': ' wallets', 'sequence': 'RagnarLocker, LockBit, and REvil are types of wallets.'},
+{'score': 0.028982503339648247, 'token': 2196, 'token_str': ' drugs', 'sequence': 'RagnarLocker, LockBit, and REvil are types of drugs.'},
+{'score': 0.020001502707600594, 'token': 11344, 'token_str': ' hackers', 'sequence': 'RagnarLocker, LockBit, and REvil are types of hackers.'}]
+
+>>>from transformers import AutoModel, AutoTokenizer
+>>>model = AutoModel.from_pretrained(folder_dir)
+>>>tokenizer = AutoTokenizer.from_pretrained(folder_dir)
+>>>text = "Recent research has suggested that there are clear differences in the language used in the Dark Web compared to that of the Surface Web."
+>>>encoded = tokenizer(text, return_tensors="pt")
+>>>output = model(**encoded)
+>>>output[0].shape
+
+torch.Size([1, 27, 768])
+
+```
 ## Citation
 If you are using the DarkBERT model, please cite the following paper accordingly:
 ```
