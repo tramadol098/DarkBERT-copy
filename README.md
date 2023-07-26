@@ -12,10 +12,10 @@ extra_gated_prompt: >-
   DarkBERT is available for access upon request. Users may submit their request
   using the form below, which includes the **name of the user**, the **user’s
   institution**, the **user’s email address that matches the
-  institution** (we especially emphasize this part; any non-academic addresses such as
+  institution** *(we especially emphasize this part; any non-academic addresses such as
   gmail, tutanota, protonmail, etc. are automatically rejected as it makes it difficult
-  for us to verify your affiliation to the institution), and the
-  **purpose of usage**. By requesting and downloading DarkBERT, the user agrees to
+  for us to verify your affiliation to the institution)*, and the
+  **purpose of usage** *(in as much detail as possible)*. By requesting and downloading DarkBERT, the user agrees to
   the following: the user acknowledges that the use of this model is restricted
   to research and/or academic purposes only. Access to the model will be granted
   after the request is manually reviewed. A request may be declined if it does
