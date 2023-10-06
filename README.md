@@ -29,9 +29,9 @@ extra_gated_prompt: >-
   user should indicate the source of this model (found at the bottom of the
   page) when using or citing the model in their research or article.
 extra_gated_fields:
-  E-mail: text
   Full Name: text
-  Institution / Organization / University: text
+  Affiliated Institution / Organization / University: text
+  E-mail (must match affiliation): text
   Position (ex doctoral student, professor, researcher, etc): text
   Purpose of Usage (Please describe the purpose of usage in as much detail as possible): text
   Country: text
