@@ -31,7 +31,7 @@ extra_gated_prompt: >-
 extra_gated_fields:
   Full Name: text
   Affiliated Institution / Organization / University: text
-  E-mail (must match affiliation): text
+  E-mail (must match affiliation, generic domains such as gmail not allowed): text
   Position (ex doctoral student, professor, researcher, etc): text
   Purpose of Usage (Please describe the purpose of usage in as much detail as possible): text
   Country: text
